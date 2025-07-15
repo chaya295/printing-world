@@ -1,0 +1,282 @@
+
+
+/* כפתורי התחברות / התנתקות */
+.loginButton,
+.logoutButton {
+  background-color: #f7d8dc;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.loginButton:hover,
+.logoutButton:hover {
+  background-color: #96BB4C;
+}
+
+/* רקע המודל */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* תוכן המודל */
+.modalContent {
+  background-color: rgba(255, 255, 255, 0.15);
+  direction: rtl;
+  text-align: right;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* כפתור סגירה */
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #999;
+  cursor: pointer;
+}
+
+/* כותרת */
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #b4875a;
+  text-align: center;
+}
+
+/* תוויות */
+.label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* שדות קלט */
+.input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+/* כפתור שליחה */
+.submitButton {
+  margin-top: 1.5rem;
+  width: 100%;
+  background-color: #f7d8dc;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.submitButton:hover {
+  background-color: #f5c2c8;
+}
+
+/* הודעה */
+.message {
+  margin-top: 1rem;
+  text-align: center;
+  color: #2a7a2a;
+  font-weight: bold;
+}
+.loginButton,
+.logoutButton {
+  background-color: rgba(255, 255, 255, 0.15); /* חצי שקוף */
+  color: rgb(128, 49, 49);
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  /* padding: 0.5rem 1rem; */
+
+
+}
+
+.loginButton:hover,
+.logoutButton:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* עטיפת קומפוננטת ההתחברות */
+.loginWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* כפתורי התחברות / התנתקות */
+.loginButton,
+.logoutButton {
+  background-color: #A13168; /* red */
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease;
+}
+
+.loginButton:hover,
+.logoutButton:hover {
+  background-color: #96BB4C;
+}
+
+/* רקע המודל */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto 0;
+  z-index: 999;
+}
+
+/* תוכן המודל */
+.modalContent {
+  background-color: rgba(255, 255, 255, 0.85); 
+  direction: rtl;
+  text-align: right;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* כפתור סגירה */
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #999;
+  cursor: pointer;
+}
+
+/* כותרת */
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #3B5D98; /* blue */
+  text-align: center;
+}
+
+/* תוויות */
+.label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #96BB4C; /* green */
+}
+
+/* שדות קלט */
+.input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.4rem;
+  border: 2px solid #EDE52C; /* yellow */
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  background-color: rgba(255, 255, 255, 0.15); /* שקיפות גבוהה */
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3B5D98; /* blue highlight */
+}
+
+.submitButton {
+  background-color: #A13168;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease;
+  width: 30%;
+  margin: 0 auto;
+
+}
+
+
+.submitButton:hover {
+  background-color: #96BB4C;
+}
+
+/* הודעה */
+.message {
+  margin-top: 1rem;
+  text-align: center;
+  color: #3B5D98; /* blue */
+  font-weight: bold;
+}
+
+.loginBar {
+  margin-right: auto;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* שכבת רקע */
+  display: flex;
+  align-items: center;   /* מרכז אנכית */
+  justify-content: center; /* מרכז אופקית */
+  z-index: 999;
+  padding: 0; /* ביטול רווחים */
+}
+
+.modalContent {
+  background-color: rgba(255, 255, 255, 0.85);
+    /* background-color: rgba(255, 255, 255, 0.15); */
+  direction: rtl;
+  text-align: right;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+}

@@ -1,0 +1,19 @@
+.homeWrapper {
+  /* background-image: url('../../assets/background.png'); */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 160px); /* התאמה לגובה navbar + footer */
+}
+
+.homeContent {
+  color: white;
+  text-shadow: 2px 2px 6px black;
+  font-size: 2rem;
+  text-align: center;
+}

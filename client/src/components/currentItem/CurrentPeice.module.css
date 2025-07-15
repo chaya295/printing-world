@@ -1,0 +1,277 @@
+.wrapper {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  direction: rtl;
+}
+
+.card {
+  background: #fffdfd;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.title {
+  text-align: center;
+  color: #b4875a;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.select,
+.input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.radioGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #3a3a3a;
+  margin-top: 1rem;
+}
+
+.fileName {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.button {
+  padding: 0.7rem 1.4rem;
+  background-color: #f7d8dc;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+
+.button:hover {
+  background-color: #f5c2c8;
+}
+
+.wrapper {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  direction: rtl;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.title {
+  text-align: center;
+  color: #3B5D98; /* כחול */
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.imagesRow {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.image {
+  width: 100%;
+  max-width: 300px;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 2px solid #EDE52C; /* צהוב */
+}
+
+.field {
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+}
+
+.select,
+.input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+}
+
+.radioGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.radioGroup label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1rem;
+  background-color: #f0f2f5;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  transition: background-color 0.2s ease;
+}
+
+.radioGroup input:checked + span {
+  font-weight: bold;
+}
+
+.total {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #96BB4C; /* ירוק */
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.fileName {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.button {
+  padding: 0.8rem 1.6rem;
+  background-color: #E2322D; /* אדום */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #bb1f1c;
+  transform: scale(1.03);
+}
+
+.imagesRow {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;  /* מוגדל מ-300 */
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 2px solid #EDE52C;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+
+.field {
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+}
+
+.select,
+.input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+.radioGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.4rem;
+}
+
+.radioGroup label {
+  font-size: 0.9rem;
+  padding: 0.3rem 0.7rem;
+}
+
+.total {
+  font-size: 1.1rem;
+  color: #96BB4C;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.button {
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  background-color: #E2322D;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #bb1f1c;
+}
+
+

@@ -1,0 +1,85 @@
+/* קופסת צור קשר */
+.contactBox {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.85); 
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  direction: rtl;
+}
+
+/* כותרת צור קשר */
+.contactTitle {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #96BB4C; /* כחול */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* טופס */
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* שדה טקסט רגיל */
+input,
+textarea {
+  outline: none;
+  border-color: #3B5D98;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #EDE52C;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #333;
+  transition: border-color 0.3s ease;
+}
+
+textarea{
+     background-color: rgba(255, 255, 255, 0.15);
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3B5D98; /* כחול */
+}
+
+/* טקסט-אזור */
+.textarea {
+  padding: 0.75rem;
+  font-size: 1rem;
+  height: 120px;
+  resize: vertical;
+  border: 2px solid #EDE52C; /* צהוב */
+  border-radius: 10px;
+  color: #333;
+  transition: border-color 0.3s ease;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #3B5D98; /* כחול */
+}
+
+/* כפתור שליחה */
+.submitButton {
+  background-color: #A13168;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease;
+  width: 30%;
+  margin: 0 auto;
+}
+
+.submitButton:hover {
+  background-color: #96BB4C;
+}

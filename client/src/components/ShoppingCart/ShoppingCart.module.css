@@ -1,0 +1,180 @@
+.cartContainer {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fffaf8;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+  direction: rtl;
+  text-align: right;
+}
+
+.title {
+  font-size: 1.6rem;
+  color: #b4875a;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.itemList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.itemContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.removeButton {
+  background-color: #f7d8dc;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.removeButton:hover {
+  background-color: #f5c2c8;
+}
+
+.purchaseButton {
+  display: block;
+  margin: 2rem auto 0;
+  padding: 0.8rem 1.5rem;
+  background-color: #d1c4a9;
+  color: #3a3a3a;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.purchaseButton:hover {
+  background-color: #bcae8e;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 1rem;
+  font-style: italic;
+}
+
+.cartContainer {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+  direction: rtl;
+  text-align: right;
+}
+
+/* כותרת */
+.title {
+  font-size: 1.8rem;
+  color: #3B5D98; /* כחול */
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* רשימת פריטים */
+.itemList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* כל פריט בעגלה */
+.item {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #EDE52C; /* קו תחתון צהוב */
+}
+
+/* תוכן פריט */
+.itemContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* כפתור הסרה */
+.removeButton {
+  background-color: #E2322D; /* אדום */
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.removeButton:hover {
+  background-color: #c7201e;
+  transform: scale(1.03);
+}
+
+/* כפתור רכישה */
+.purchaseButton {
+  display: block;
+  margin: 2rem auto 0;
+  padding: 0.8rem 1.5rem;
+  background-color: #96BB4C; /* ירוק */
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.purchaseButton:hover {
+  background-color: #247037;
+  transform: scale(1.03);
+}
+
+/* הודעה כאשר אין פריטים בעגלה */
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 1rem;
+  font-style: italic;
+}
+
+/* קישור לפריט */
+.itemLink {
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.itemLink:hover {
+  opacity: 0.9;
+}
+
+.itemLink img {
+  max-height: 100px;
+  border-radius: 12px;
+  border: 2px solid #3B5D98; /* גבול כחול */
+}
+
+
+
