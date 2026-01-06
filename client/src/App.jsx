@@ -12,24 +12,25 @@ import { AuthProvider } from './components/tools/AuthContext';
 import CurrentItemRouter from './components/CurrentItemRouter';
 import ContactUs from './components/ContactUs/ContactUs';
 import FooterNav from './components/Navigation/Footernav';
+
 function App() {
-
-
   return (
     <AuthProvider>
       <CartProvider>
         <Router>
-          <Navigation />
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/shoppingCart" element={<ShoppingCart />} />
-            <Route path="/orders" element={<Orders />} />
-            <Route path="/:category" element={<DisplayItems />} />
-            <Route path="/:category/current/:id" element={<CurrentItemRouter />} />
-            <Route path="/ContactUs" element={<ContactUs />} />
-          </Routes>
+          <div className="app-container">
+            <Navigation />
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/shoppingCart" element={<ShoppingCart />} />
+              <Route path="/orders" element={<Orders />} />
+              <Route path="/:category" element={<DisplayItems />} />
+              <Route path="/:category/current/:id" element={<CurrentItemRouter />} />
+              <Route path="/ContactUs" element={<ContactUs />} />
+            </Routes>
+            <FooterNav/>
+          </div>
         </Router>
-        <FooterNav/>     
       </CartProvider>
     </AuthProvider>
   )

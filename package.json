@@ -1,24 +1,33 @@
 {
-  "name": "finalproject",
+  "name": "printing-world",
   "version": "1.0.0",
+  "description": "אתר דפוס מקצועי להזמנות חתונה, בר/בת מצווה, ברכונים ועוד",
   "type": "module",
-  "lockfileVersion": 3,
-  "requires": true,
-  "packages": {
-    "": {
-      "name": "finalproject",
-      "version": "1.0.0",
-      "license": "ISC",
-      "dependencies": {
-        "bcrypt": "^6.0.0",
-        "cors": "^2.8.5",
-        "dotenv": "^16.5.0",
-        "express": "^5.1.0",
-        "mysql2": "^3.14.1",
-        "nodemailer": "^7.0.3",
-        "react-router-dom": "^7.6.2"
-      }
-    },
+  "main": "server/App.js",
+  "scripts": {
+    "start": "node server/App.js",
+    "dev": "node server/App.js",
+    "client": "cd client && npm run dev",
+    "install-client": "cd client && npm install",
+    "build-client": "cd client && npm run build",
+    "setup": "npm install && npm run install-client",
+    "create-db": "node db/createTables.js"
+  },
+  "keywords": ["printing", "wedding", "invitations", "hebrew", "nodejs", "react"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.1",
+    "nodemailer": "^7.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
     "node_modules/accepts": {
       "version": "2.0.0",
       "resolved": "https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz",

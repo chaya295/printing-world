@@ -7,15 +7,8 @@ import { useAuth } from "../tools/AuthContext";
 export default function Navigation() {
     const { user } = useAuth();
     const navigate = useNavigate();
-    const [showMenu, setShowMenu] = useState(false);
-    const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
-    const handleSelectChange = (e) => {
-        const value = e.target.value;
-        if (value) {
-            navigate(value);
-        }
-    };
+
 
     return (
         <header className={styles.navContainer}>
@@ -26,19 +19,13 @@ export default function Navigation() {
                     className={styles.logo}
                 />
 
-                <div
-                    className={styles.dropdownWrapper}
-                    onMouseEnter={() => setIsDropdownOpen(true)}
-                    onMouseLeave={() => setIsDropdownOpen(false)}
-                >
+                <div className={styles.dropdownWrapper}>
                     <span className={styles.navItem}>הזמנות</span>
-                    {isDropdownOpen && (
-                        <div>
-                            <Link to="/invitationsBatMizva" className={styles.dropdownItem}>הזמנות בת מצווה</Link>
-                            <Link to="/invitationsBarMizva" className={styles.dropdownItem}>הזמנות בר מצווה</Link>
-                            <Link to="/invitationsWedding" className={styles.dropdownItem}>הזמנות חתונה</Link>
-                        </div>
-                    )}
+                    <div className={styles.dropdown}>
+                        <Link to="/invitationsBatMizva" className={styles.dropdownItem}>הזמנות בת מצווה</Link>
+                        <Link to="/invitationsBarMizva" className={styles.dropdownItem}>הזמנות בר מצווה</Link>
+                        <Link to="/invitationsWedding" className={styles.dropdownItem}>הזמנות חתונה</Link>
+                    </div>
                 </div>
 
                 <Link className={styles.navItem} to="/blessing">ברכונים</Link>
@@ -62,13 +49,7 @@ export default function Navigation() {
                 <Login />
             </div>
 
-            {showMenu && (
-                <div className={styles.menuContainer}>
-                    <Link to="/invitationsBatMizva" className={styles.menuItem}>הזמנות בת מצווה</Link>
-                    <Link to="/invitationsBarMizva" className={styles.menuItem}>הזמנות בר מצווה</Link>
-                    <Link to="/invitationsWedding" className={styles.menuItem}>הזמנות חתונה</Link>
-                </div>
-            )}
+
         </header>
     );
 }

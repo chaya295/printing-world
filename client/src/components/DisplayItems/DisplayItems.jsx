@@ -1,13 +1,48 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import requests from '../tools/requests';
 import styles from './DisplayItems.module.css';
 import { useAuth } from "../tools/AuthContext";
 
+// קומפוננטת תמונה מותאמת עם lazy loading
+const OptimizedImage = ({ src, alt, className }) => {
+    const [isLoaded, setIsLoaded] = useState(false);
+    const [hasError, setHasError] = useState(false);
+    
+    const optimizedSrc = src.includes('cloudinary.com') 
+        ? src.replace('/upload/', '/upload/c_fill,w_300,h_300,q_auto,f_auto/') 
+        : src;
+    
+    return (
+        <div className={styles.imageContainer}>
+            {!isLoaded && !hasError && (
+                <div className={styles.imagePlaceholder}>
+                    <div className={styles.spinner}></div>
+                </div>
+            )}
+            <img 
+                src={optimizedSrc}
+                alt={alt}
+                className={`${className} ${isLoaded ? styles.loaded : styles.loading}`}
+                onLoad={() => setIsLoaded(true)}
+                onError={() => setHasError(true)}
+                loading="lazy"
+                style={{ display: hasError ? 'none' : 'block' }}
+            />
+            {hasError && (
+                <div className={styles.errorPlaceholder}>
+                    תמונה לא זמינה
+                </div>
+            )}
+        </div>
+    );
+};
+
 export default function DisplayItems() {
     const [itemsData, setItemsData] = useState([]);
     const [error, setError] = useState(null);
     const [prices, setPrices] = useState([]);
+    const [loading, setLoading] = useState(true);
     const { category } = useParams();
     const { user } = useAuth();
     const [isAddItemDetails, setIsAddItemDetails] = useState(false);
@@ -15,6 +50,7 @@ export default function DisplayItems() {
 
     useEffect(() => {
         const fetchData = async () => {
+            setLoading(true);
             try {
                 const items = await requests.get(`inventory/?category=${category}`);
                 let pricesCategory = category;
@@ -30,6 +66,8 @@ export default function DisplayItems() {
                 setPrices(prices);
             } catch (error) {
                 setError(error);
+            } finally {
+                setLoading(false);
             }
         };
         fetchData();
@@ -66,12 +104,21 @@ export default function DisplayItems() {
 
     const uniqueSizes = [...new Set(prices.map(item => item.size))];
 
+    if (loading) {
+        return (
+            <div className={styles.loadingContainer}>
+                <div className={styles.spinner}></div>
+                <p>טוען פריטים...</p>
+            </div>
+        );
+    }
+
     return (
         <div className={styles.itemsContainer}>
             {itemsData.map((item, i) => (
                 <div key={i} className={styles.card}>
                     <Link to={`/${category}/current/${item.id}`} state={{ item, prices, category }}>
-                        <img src={item.src} className={styles.image} alt={item.title} />
+                        <OptimizedImage src={item.src} className={styles.image} alt={item.title} />
                         <div className={styles.title}>{item.title}</div>
                     </Link>
                     {user && user.role === 'admin' && (
