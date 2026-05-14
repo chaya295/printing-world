@@ -1,0 +1,15 @@
+services:
+  server:
+    build: .
+    env_file: .env
+    ports:
+      - "3000:3000"
+    restart: always
+
+  client:
+    build: ./client
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+    restart: always
