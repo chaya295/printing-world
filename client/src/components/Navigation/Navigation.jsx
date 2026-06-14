@@ -37,8 +37,11 @@ export default function Navigation() {
                 <Link className={styles.navItem} to="/eatingPage">דף אכיל</Link>
                 <Link className={styles.navItem} to="/transparents">שקף טרנספר</Link>
                 
-                {user?.role === "admin" ? (
-                    <Link className={styles.navItem} to="/orders">הזמנות שבוצעו</Link>
+                {user?.role === 'admin' ? (
+                    <>
+                        <Link className={styles.navItem} to="/orders">הזמנות שבוצעו</Link>
+                        <Link className={styles.navItem} to="/dashboard">📊 דשבורד</Link>
+                    </>
                 ) : (
                     <Link className={styles.navItem} to="/shoppingCart">עגלת קניות</Link>
                 )}

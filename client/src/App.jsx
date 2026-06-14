@@ -8,6 +8,7 @@ import DisplayItems from './components/DisplayItems/DisplayItems';
 import Home from './components/Home/Home';
 import CurrentInvitation from './components/currentItem/CurrentInvitation';
 import Orders from './components/ShoppingCart/Orders';
+import Dashboard from './components/Dashboard/Dashboard';
 import { AuthProvider } from './components/tools/AuthContext';
 import CurrentItemRouter from './components/CurrentItemRouter';
 import ContactUs from './components/ContactUs/ContactUs';
@@ -24,6 +25,7 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/shoppingCart" element={<ShoppingCart />} />
               <Route path="/orders" element={<Orders />} />
+              <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/:category" element={<DisplayItems />} />
               <Route path="/:category/current/:id" element={<CurrentItemRouter />} />
               <Route path="/ContactUs" element={<ContactUs />} />

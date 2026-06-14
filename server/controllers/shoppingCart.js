@@ -1,4 +1,4 @@
-import { queryGetItems, queryDeleteItems, queryPostItems, queryGetOrders } from '../service/shoppingCartQueries.js';
+import { queryGetItems, queryDeleteItems, queryPostItems, queryGetOrders, queryGetDashboardStats } from '../service/shoppingCartQueries.js';
 
 
 export async function getItems(req, res) {
@@ -36,14 +36,9 @@ export async function updateItems(req, res) {
 
 export async function getOrders(req, res) {
     try {
-        console.log(req.query);
-
         const isPaid = req.query.isPaid;
         const isPlaced = req.query.isPlaced;
-
         const items = await queryGetOrders(isPaid,isPlaced);
-        console.log(items);
-
         res.status(200).json(items)
         return
     }
@@ -51,5 +46,14 @@ export async function getOrders(req, res) {
         console.log(err)
         res.status(500).json({ error: err.message });
         return
+    }
+}
+
+export async function getDashboardStats(req, res) {
+    try {
+        const stats = await queryGetDashboardStats();
+        res.status(200).json(stats);
+    } catch (err) {
+        res.status(500).json({ error: err.message });
     }
 }

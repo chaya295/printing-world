@@ -27,10 +27,27 @@ console.log(cart);
 }
 
 export async function queryGetOrders(isPaid,isPlaced){
-  
     let query = `SELECT * FROM shoppingcart WHERE isPaid = ? AND isPlaced = ?`;    
     const [result] = await con.query(query, [isPaid,isPlaced]);
-            console.log(result);
-
     return result;
+}
+
+export async function queryGetDashboardStats() {
+    const [revenueByCategory] = await con.query(
+        `SELECT category, SUM(price * quantity) as total FROM shoppingcart WHERE isPaid = 1 GROUP BY category ORDER BY total DESC`
+    );
+    const [ordersByStatus] = await con.query(
+        `SELECT 
+            SUM(CASE WHEN isPaid=1 AND isPlaced=0 THEN 1 ELSE 0 END) as pending,
+            SUM(CASE WHEN isPaid=1 AND isPlaced=1 THEN 1 ELSE 0 END) as completed,
+            SUM(CASE WHEN isPaid=0 THEN 1 ELSE 0 END) as unpaid
+        FROM shoppingcart`
+    );
+    const [topProducts] = await con.query(
+        `SELECT category, type, SUM(quantity) as totalQty FROM shoppingcart WHERE isPaid=1 GROUP BY category, type ORDER BY totalQty DESC LIMIT 5`
+    );
+    const [monthlyRevenue] = await con.query(
+        `SELECT DATE_FORMAT(NOW(), '%Y-%m') as month, SUM(price * quantity) as total FROM shoppingcart WHERE isPaid=1`
+    );
+    return { revenueByCategory, ordersByStatus: ordersByStatus[0], topProducts, monthlyRevenue };
 }
